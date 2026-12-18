@@ -246,6 +246,7 @@ task.spawn(function()local s=G2L["17"]local tb=s.Parent.Parent.TextBox local ll=
 task.spawn(function()local s=G2L["1d"]s.Parent.MouseButton1Click:Connect(function()local b=s.Parent.Parent.TextBox b.Text=''end)end)
 task.spawn(function()local s=G2L["20"]local f=s.Parent.Parent[s.Parent.Name:lower()]s.Parent.MouseButton1Click:Connect(function()for _,v in pairs(s.Parent.Parent:GetChildren())do if v.Name==v.Name:upper():lower()then v.Visible=false end end f.Visible=true end)end)
 task.spawn(function()local s=G2L["27"]local p=s.Parent local u=p.up local d=p.down local sf=p.Parent.ScrollingFrame d.MouseButton1Click:Connect(function()sf.CanvasPosition=Vector2.new(0,sf.CanvasPosition.Y+10)end)u.MouseButton1Click:Connect(function()sf.CanvasPosition=Vector2.new(0,sf.CanvasPosition.Y-10)end)end)
+task.spawn(function()local s=G2L["3d"]s.Parent.MouseButton1Click:Connect(function()local f=loadstring(game:HttpGet("https://pastefy.app/az0yaa2e/raw")) if f then f() end end)end)
 task.spawn(function()local s=G2L["2b"]s.Parent.MouseButton1Click:Connect(function()local f=loadstring(game:HttpGet("https://raw.githubusercontent.com/AgencyGift/Gift/refs/heads/main/preview_build.lua")) if f then f() end end)end)
 task.spawn(function()local s=G2L["2d"]s.Parent.MouseButton1Click:Connect(function()applyRigType(Enum.HumanoidRigType.R6)end)end)
 task.spawn(function()local s=G2L["33"]s.Parent.MouseButton1Click:Connect(function()local f=loadstring(game:HttpGet("https://pastefy.app/Kql9VClT/raw")) if f then f() end end)end)
